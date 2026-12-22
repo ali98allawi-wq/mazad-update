@@ -1,0 +1,8 @@
+مزاد السيارات - Credits
+
+Vehicle and interior 3D models (sedan, saloon, supercar, pickup, roadsters, trucks,
+motorcycles, scooter, bedroom suite): vinish.dev, licensed under CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+Changes: simplified, recoloured and converted to a compact format.
+
+Human base meshes and animations: Quaternius (quaternius.com), CC0 1.0
