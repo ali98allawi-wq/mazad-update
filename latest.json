@@ -3,8 +3,8 @@
  "name": "2.0.4",
  "min_apk": 1,
  "file": "patch-15.zip",
- "size": 109441,
- "sha256": "7b14568a3df6a1258c94a9c2f069cc84dffd70b7b9c40d9d9f5179a7880ed9ac",
+ "size": 109558,
+ "sha256": "4c3a6fbe0278c4c608b9fa04cb5c25c8b891db5c89d6b529793b5246387e89ca",
  "notes": [
   "تصليح القائمة بالأجهزة الي لغتها عربي"
  ]
